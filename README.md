@@ -28,14 +28,14 @@ Prerequisition：
 
 1. 确保您已经安装了 [HACS](https://hacs.xyz/)
 2. 在 HACS 中添加自定义仓库：
-   - 仓库地址：`https://github.com/jbrftgl/jiangpu_water`
+   - 仓库地址：`https://github.com/jbrftgl/pukou_water`
    - 类别：集成
 3. 在 HACS 中搜索 "Pukou water" 并安装
 
 ### 方法 2: 手动安装
 
 1. 下载此仓库
-2. 将 `jiangpu_water` 文件夹复制到您的 Home Assistant 的 `custom_components` 目录
+2. 将 `pukou_water` 文件夹复制到您的 Home Assistant 的 `custom_components` 目录
 3. 重启 Home Assistant
 
 ## 配置
@@ -44,7 +44,7 @@ Prerequisition：
 
 1. 在 Home Assistant 中，转到 **配置** > **集成**
 2. 点击右下角的 **添加集成**
-3. 搜索 "jiangpu Water"
+3. 搜索 "pukou Water"
 4. 输入以下信息：
    - OpenID：从浦口水务微信公众号获取
    - 户号：您的水表户号
@@ -105,4 +105,4 @@ logger:
 ## 许可证
 
 MIT License
-# jiangpu_water
+# pukou_water
