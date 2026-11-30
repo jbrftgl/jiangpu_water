@@ -1,6 +1,6 @@
-"""Constants for the Nanjing Water integration."""
-DOMAIN = "nanjing_water"
-DEFAULT_NAME = "Nanjing Water"
+"""Constants for the PuKou Water integration."""
+DOMAIN = "PuKou_water"
+DEFAULT_NAME = "PuKou Water"
 
 CONF_OPENID = "openid"
 CONF_ACCOUNT = "account"
