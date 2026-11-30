@@ -1,7 +1,7 @@
 {
-    "domain": "nanjing_water",
-    "name": "Nanjing Water",
-    "documentation": "https://github.com/yourusername/nanjing_water",
+    "domain": "pukou_water",
+    "name": "PuKou Water",
+    "documentation": "https://github.com/yourusername/pukou_water",
     "dependencies": [],
     "codeowners": ["@yourusername"],
     "requirements": ["aiohttp"],
