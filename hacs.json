@@ -1,5 +1,5 @@
 {
-  "country": ["CN"],
-  "name": "浦口自来水",
-  "render_readme": true,
+  "name": "Pukou Water",
+  "content_in_root": false,
+  "homeassistant": "2024.5.0"
 }
