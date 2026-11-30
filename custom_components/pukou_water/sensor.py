@@ -1,4 +1,4 @@
-"""The Nanjing Water sensor."""
+"""The PuKou Water sensor."""
 from __future__ import annotations
 
 import logging
@@ -28,8 +28,8 @@ from .const import (
 
 _LOGGER = logging.getLogger(__name__)
 
-class NanjingWaterCoordinator(DataUpdateCoordinator):
-    """Nanjing Water data coordinator."""
+class PuKouWaterCoordinator(DataUpdateCoordinator):
+    """PuKou Water data coordinator."""
 
     def __init__(
         self,
@@ -43,7 +43,7 @@ class NanjingWaterCoordinator(DataUpdateCoordinator):
         super().__init__(
             hass,
             _LOGGER,
-            name="Nanjing Water",
+            name="PuKou Water",
             update_interval=timedelta(hours=update_interval),
         )
         self.openid = openid
@@ -134,12 +134,12 @@ class NanjingWaterCoordinator(DataUpdateCoordinator):
             _LOGGER.error("Unexpected error: %s", err)
             return None
 
-class NanjingWaterSensor(CoordinatorEntity, SensorEntity):
-    """Representation of a Nanjing Water sensor."""
+class PuKouWaterSensor(CoordinatorEntity, SensorEntity):
+    """Representation of a PuKou Water sensor."""
 
     def __init__(
         self,
-        coordinator: NanjingWaterCoordinator,
+        coordinator: PuKouWaterCoordinator,
         sensor_type: str,
         name: str,
         unit_of_measurement: str,
@@ -196,8 +196,8 @@ async def async_setup_entry(
     entry: ConfigEntry,
     async_add_entities: AddEntitiesCallback,
 ) -> None:
-    """Set up the Nanjing Water sensors."""
-    coordinator = NanjingWaterCoordinator(
+    """Set up the PuKou Water sensors."""
+    coordinator = PuKouWaterCoordinator(
         hass,
         entry.data["openid"],
         entry.data["account"],
@@ -209,7 +209,7 @@ async def async_setup_entry(
     entities = []
     for sensor_type, sensor_info in SENSOR_TYPES.items():
         entities.append(
-            NanjingWaterSensor(
+            PuKouWaterSensor(
                 coordinator,
                 sensor_type,
                 sensor_info["name"],
