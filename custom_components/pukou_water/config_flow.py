@@ -1,4 +1,4 @@
-"""Config flow for Nanjing Water integration."""
+"""Config flow for PuKou Water integration."""
 from __future__ import annotations
 
 import logging
@@ -22,8 +22,8 @@ from .const import (
 
 _LOGGER = logging.getLogger(__name__)
 
-class NanjingWaterConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
-    """Handle a config flow for Nanjing Water."""
+class PuKouWaterConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
+    """Handle a config flow for PuKou Water."""
 
     VERSION = 1
 
@@ -53,7 +53,7 @@ class NanjingWaterConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 self._abort_if_unique_id_configured()
 
                 return self.async_create_entry(
-                    title=f"Nanjing Water {user_input[CONF_ACCOUNT]}",
+                    title=f"PuKou Water {user_input[CONF_ACCOUNT]}",
                     data={
                         CONF_OPENID: user_input[CONF_OPENID],
                         CONF_ACCOUNT: user_input[CONF_ACCOUNT],
